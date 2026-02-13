@@ -1,0 +1,11 @@
+streamlit
+pandas
+requests
+beautifulsoup4
+scikit-learn
+plotly
+schedule
+pandas-datareader
+openpyxl
+yfinance
+xlrd>=2.0.1
